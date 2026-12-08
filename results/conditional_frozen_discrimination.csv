@@ -1,0 +1,3 @@
+cohort,n,deaths,C,lo,hi,bootstrap_success,qualification
+TCIA_AB,36,31,0.5690846286701209,0.4420651499236058,0.6964311899010217,1000,TCIA OS origin unconfirmed; conditional discrimination only
+WAW-TACE_nonindependent,233,170,0.5556444335056199,0.5060926658170861,0.5993341874020321,1000,"Same center, nine overlaps, future-treatment selection; NOT independent"

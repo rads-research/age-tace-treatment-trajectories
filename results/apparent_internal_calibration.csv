@@ -1,0 +1,10 @@
+cohort,model,horizon_recorded_days,mean_predicted_survival,observed_KM_survival,apparent_IPCW_Brier,min_censoring_survival,qualification
+WAW-TACE-2,age,365,0.8273919655634704,0.8275874356666026,0.14278009201959999,0.9137631540569728,"apparent, not optimism-corrected"
+WAW-TACE-2,clinical,365,0.8243773500501241,0.8275874356666026,0.13333274884067084,0.9137631540569728,"apparent, not optimism-corrected"
+WAW-TACE-2,combined,365,0.8241937779879477,0.8275874356666026,0.13121967440024773,0.9137631540569728,"apparent, not optimism-corrected"
+WAW-TACE,age,365,0.7337628845348738,0.7339055793991422,0.19535303922680067,1.0,"apparent, not optimism-corrected"
+WAW-TACE,clinical,365,0.7317721439356657,0.7339055793991422,0.1879616600627661,1.0,"apparent, not optimism-corrected"
+WAW-TACE,combined,365,0.731859142110824,0.7339055793991422,0.18812129440450817,1.0,"apparent, not optimism-corrected"
+TCIA,age,365,0.7779995998276752,0.7796352583586631,0.1770213601032901,0.9894736842105263,"apparent, not optimism-corrected; TCIA time origin unconfirmed"
+TCIA,clinical,365,0.7749184686362001,0.7796352583586631,0.16811157525491394,0.9894736842105263,"apparent, not optimism-corrected; TCIA time origin unconfirmed"
+TCIA,combined,365,0.7771341349017972,0.7796352583586631,0.17380669233199622,0.9894736842105263,"apparent, not optimism-corrected; TCIA time origin unconfirmed"

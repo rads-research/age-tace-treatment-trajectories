@@ -1,0 +1,4 @@
+age_group,n,count_observed,median_total,mean_total,median_followup_days
+<65,104,104,2.0,2.480769230769231,585.5
+65-74,77,77,2.0,3.3376623376623376,877.0
+75+,52,52,2.0,3.0,1047.0

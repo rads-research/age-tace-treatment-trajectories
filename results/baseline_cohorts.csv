@@ -1,0 +1,4 @@
+cohort,records,deaths,age_median,age_IQR_low,age_IQR_high,age65plus,age75plus,female,CP_nonA,CP_missing,BCLC_A,BCLC_B,BCLC_C_D,BCLC_missing
+WAW-TACE-2,204,99,71.0,64.0,77.0,148,68,42,23,2,155,48,0,1
+WAW-TACE,233,170,66.0,60.0,73.0,129,52,48,26,0,169,64,0,0
+TCIA,105,93,69.0,59.0,76.0,67,31,37,19,0,12,24,69,0
